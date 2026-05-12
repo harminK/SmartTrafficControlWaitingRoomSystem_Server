@@ -1,0 +1,26 @@
+declare const PORT: number;
+declare const JWT_KEY: string | undefined;
+declare const CRYPTO_SECRET_KEY: string | undefined;
+declare const NODE_ENV: string | undefined;
+declare const IV: string | undefined;
+declare const ADMIN_EMAIL: string | undefined;
+declare const ADMIN_PASSWORD: string | undefined;
+declare const ADMIN_NAME: string | undefined;
+declare const ADMIN_KEY: string | undefined;
+declare const GOOGLE_CLIENT_ID: string | undefined;
+declare const MONGO_URL: string | undefined;
+declare const DATA_BASE_URL: string | undefined;
+declare const SMTP_MAIL: string | undefined;
+declare const SMTP_PASSWORD: string | undefined;
+declare const EMAILJS_PUBLIC_KEY: string | undefined;
+declare const EMAILJS_PRIVATE_KEY: string | undefined;
+declare const EMAILJS_SERVICE_ID: string | undefined;
+declare const EMAILJS_TEMPLATE_ID: string | undefined;
+declare const CLIENT_URL: string | undefined;
+declare const FORNTEND_URL: string;
+declare const REDIS_URL: string;
+declare const REDIS_TOKEN: string;
+declare const WORKER_INTERVAL: number;
+declare const PROCESS_TIME: number;
+export { PORT, JWT_KEY, CRYPTO_SECRET_KEY, NODE_ENV, IV, ADMIN_KEY, MONGO_URL, DATA_BASE_URL, SMTP_MAIL, FORNTEND_URL, ADMIN_NAME, GOOGLE_CLIENT_ID, SMTP_PASSWORD, ADMIN_EMAIL, ADMIN_PASSWORD, CLIENT_URL, EMAILJS_PUBLIC_KEY, EMAILJS_PRIVATE_KEY, EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, REDIS_URL, REDIS_TOKEN, WORKER_INTERVAL, PROCESS_TIME };
+//# sourceMappingURL=config.d.ts.map

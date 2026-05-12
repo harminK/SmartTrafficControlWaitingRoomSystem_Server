@@ -1,0 +1,31 @@
+declare const _default: {
+    SUCCESS: number;
+    CREATED: number;
+    ACCEPTED: number;
+    NO_CONTENT: number;
+    RESET_CONTENT: number;
+    PARTIAL_CONTENT: number;
+    BAD_REQUEST: number;
+    UNAUTHORIZED: number;
+    PAYMENT_REQUIRED: number;
+    FORBIDDEN: number;
+    NOT_FOUND: number;
+    METHOD_NOT_ALLOWED: number;
+    CONFLICT: number;
+    GONE: number;
+    LENGTH_REQUIRED: number;
+    INTERNAL_SERVER_ERROR: number;
+    NOT_IMPLEMENTED: number;
+    BAD_GATEWAY: number;
+    SERVICE_UNAVAILABLE: number;
+    GATEWAY_TIMEOUT: number;
+    HTTP_VERSION_NOT_SUPPORTED: number;
+    VARIANT_ALSO_NEGOTIATES: number;
+    INSUFFICIENT_STORAGE: number;
+    UNPROCESSABLE_ENTITY: number;
+    LOCKED: number;
+    FAILED_DEPENDENCY: number;
+    TOO_MANY_REQUESTS: number;
+};
+export default _default;
+//# sourceMappingURL=httpStatusCode.d.ts.map
